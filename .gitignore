@@ -1,0 +1,20 @@
+# Виртуальное окружение
+venv/
+env/
+.venv/
+
+# База данных SQLite
+*.db
+*.sqlite3
+
+# Кэш Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Настройки VS Code
+.vscode/
+
+# Системные файлы
+.DS_Store
+Thumbs.db
